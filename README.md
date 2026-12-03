@@ -10,7 +10,6 @@ O conteúdo reúne a primeira página em HTML e os laboratórios de JavaScript, 
 - **CSS3** — estilização e organização visual
 - **JavaScript** — lógica, validação e interação
 
-> Os projetos são estáticos e não utilizam frameworks ou dependências externas.
 
 ## Conteúdo do repositório
 
