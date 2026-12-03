@@ -1,10 +1,10 @@
-# Desenvolvimento de Interface — ADS
+# Desenvolvimento de Interface — ADS B
 
 **Estudante:** Enzo Noronha Costa Sousa
 
 **Curso:** Análise e Desenvolvimento de Sistemas
 
-**Disciplina:** Desenvolvimento de Interface Turma A
+**Disciplina:** Desenvolvimento de Interface Turma B
 
 **Professora:** Kadidja Valéria
 
