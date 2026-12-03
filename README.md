@@ -14,7 +14,27 @@
 
 Este repositório reúne as atividades práticas desenvolvidas durante a disciplina **Desenvolvimento de Interface**, com o objetivo de aplicar os conhecimentos adquiridos em sala de aula por meio de exercícios e pequenos projetos.
 
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+- Visual Studio Code
+
+## Como executar
+
+1. Faça o download ou clone este repositório.
+2. Abra a pasta da aula desejada.
+3. Execute o arquivo `index.html` no navegador.
+4. Para ver as saídas de console, abra as Ferramentas do Desenvolvedor (`F12`) e selecione **Console**.
+
+---
+
 ## Aula 01 — Introdução ao JavaScript
+
+**Pasta:** `Aula01-JavaScript`
 
 ### Conteúdos estudados
 
@@ -31,25 +51,55 @@ Este repositório reúne as atividades práticas desenvolvidas durante a discipl
 - Cadastro simples de usuário.
 - Calculadora de operações matemáticas.
 - Calculadora de média de notas.
+- Exercícios de fixação no console.
 
-### Tecnologias utilizadas
+---
 
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
-- Visual Studio Code
+## Aula 02 — Entrada de dados, DOM e estruturas condicionais
 
-### Como executar
+**Pasta:** `aula02-javascript`
 
-1. Faça o download ou clone este repositório.
-2. Abra a pasta da aula.
-3. Execute o arquivo `index.html` no navegador.
+### Conteúdos estudados
 
-### Aprendizados 
+- Leitura de valores digitados em campos HTML com `.value`.
+- Localização de elementos com `document.getElementById()`.
+- Conversão de dados com `Number()`.
+- Captura de cliques com `addEventListener`.
+- Estruturas condicionais: `if`, `else if` e `else`.
+- Validação de campos antes do cálculo.
+- Exibição de mensagens na página com `textContent`.
 
-Registre aqui o que você aprendeu nesta aula e quais dificuldades encontrou.
+### Atividades desenvolvidas
+
+- `laboratorio-idade`: verificador de idade que informa se a pessoa é maior ou menor de idade.
+- `laboratorio-media`: calculadora de média com situação (Aprovado ou Recuperação) e indicação do campo inválido.
+- `exercicios`: par ou ímpar, desconto, acesso, saudação no DOM e classificação de temperatura.
+- `evidencias`: capturas de tela dos testes.
+
+---
+
+## Aula 03 — DOM, eventos e projeto integrador
+
+**Pasta:** `aula03-javascript`
+
+### Conteúdos estudados
+
+- Seleção de elementos com `document.querySelector()`.
+- Alteração de conteúdo com `textContent`.
+- Eventos de clique com `addEventListener`.
+- Validação de campos vazios e de notas fora da faixa.
+- Uso de `some()` para verificar uma lista de valores.
+- Funções para separar a lógica da interface.
+- Template literals e `toFixed()` para montar a mensagem final.
+
+### Atividades desenvolvidas
+
+- Calculadora de média com nome do estudante, três notas e classificação em Aprovado, Recuperação ou Reprovado.
+- Arquivos separados: `index.html`, `estilo.css` e `script.js`.
+- `registro-de-testes.md` com cinco casos de teste.
+- `evidencias`: capturas de tela de cada teste.
+
+---
 
 ## Organização das aulas
 
@@ -67,23 +117,14 @@ A cada aula, o estudante acrescentará um novo projeto ou atividade ao mesmo rep
 - Estruturas condicionais.
 - Interfaces que tomam decisões.
 
-### Aula 3 — Estruturas de repetição e funções
+### Aula 3 — DOM, eventos e projeto integrador
 
-- Estruturas de repetição.
-- Criação de funções.
-- Automatização e reutilização de código.
-
-### Aula 4 — Eventos e manipulação do DOM
-
-- Eventos em JavaScript.
 - Manipulação do DOM.
-- Interatividade nas páginas web.
+- Eventos e validação.
+- Funções e organização do código.
 
 ### Aulas seguintes — Projetos integradores
 
 - Desenvolvimento de interfaces completas.
 - Integração dos conhecimentos estudados.
 - Criação de projetos práticos.
-
-
-
