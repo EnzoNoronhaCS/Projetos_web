@@ -1,14 +1,8 @@
-// =====================================================
-// 4.1. Primeiro teste no console
-// =====================================================
 console.log("Olá, estudante de ADS!");
 console.log("Minha primeira aplicação JavaScript.");
 
-// =====================================================
-// Laboratório 1: Cadastro simples de usuário
-// =====================================================
-const nome = "Ana Souza";
-const email = "exemplo@email.com";
+const nome = "Enzo Noronha Costa Sousa";
+const email = "enzo.noronha@email.com";
 let idade = 19;
 let usuarioAtivo = true;
 const anoNascimento = 2007;
@@ -22,16 +16,11 @@ console.log("Usuário ativo:", usuarioAtivo);
 console.log("Ano de nascimento:", anoNascimento);
 console.log("Idade estimada em 2026:", idadeEstimada);
 
-// =====================================================
-// Exercícios de fixação
-// =====================================================
-
-// 1. Cadastro de estudante
-const nomeEstudante = "Ana Souza";
+const nomeEstudante = "Enzo Noronha Costa Sousa";
 const matricula = "2026001234";
 const curso = "Análise e Desenvolvimento de Sistemas";
 const periodo = 2;
-const situacaoAcademica = "Matriculada";
+const situacaoAcademica = "Matriculado";
 console.log("1. CADASTRO DE ESTUDANTE");
 console.log("Nome:", nomeEstudante);
 console.log("Matrícula:", matricula);
@@ -39,13 +28,11 @@ console.log("Curso:", curso);
 console.log("Período:", periodo);
 console.log("Situação:", situacaoAcademica);
 
-// 2. Compra
 const preco = 150;
 const quantidade = 2;
 const valorTotal = preco * quantidade;
 console.log("2. Valor total da compra: R$", valorTotal.toFixed(2));
 
-// 3. Desconto
 const precoProduto = 200;
 const percentualDesconto = 15;
 const valorDesconto = (precoProduto * percentualDesconto) / 100;
@@ -53,14 +40,12 @@ const precoFinal = precoProduto - valorDesconto;
 console.log("3. Desconto: R$", valorDesconto.toFixed(2));
 console.log("3. Preço final: R$", precoFinal.toFixed(2));
 
-// 4. Comparação
 const idadeTeste = 18;
 console.log("4. idade > 18:", idadeTeste > 18);
 console.log("4. idade < 18:", idadeTeste < 18);
 console.log("4. idade === 18:", idadeTeste === 18);
 console.log("4. idade >= 18:", idadeTeste >= 18);
 
-// 5. Operadores lógicos
 const idadePessoa = 22;
 const possuiCadastro = true;
 const contaAtiva = true;
@@ -68,13 +53,9 @@ console.log("5. Idade mínima e cadastro:", idadePessoa >= 18 && possuiCadastro)
 console.log("5. Conta ativa ou cadastro:", contaAtiva || possuiCadastro);
 console.log("5. Conta não ativa:", !contaAtiva);
 
-// 6. Par ou ímpar
 const numeroTeste = 7;
 console.log("6. O número", numeroTeste, "é par?", numeroTeste % 2 === 0);
 
-// =====================================================
-// Laboratório 2: Calculadora de operações
-// =====================================================
 const botao = document.getElementById("btnCalcular");
 
 botao.addEventListener("click", function () {
@@ -104,9 +85,6 @@ botao.addEventListener("click", function () {
   `;
 });
 
-// =====================================================
-// Laboratório 3: Desafio - Calculadora de média
-// =====================================================
 const botaoMedia = document.getElementById("calcular");
 
 botaoMedia.addEventListener("click", function () {
