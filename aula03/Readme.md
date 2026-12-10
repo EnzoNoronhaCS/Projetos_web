@@ -33,6 +33,16 @@ Aplicação web que recebe o nome do estudante e três notas, valida os dados e 
 
 Os cinco testes deram o resultado esperado.
 
+# Registro de testes
+
+| Nº | Entrada | Resultado esperado | Resultado obtido |
+|---|---|---|---|
+| 1 | Nome: Enzo · Notas: vazio, 8, 9 | Mensagem de preenchimento | Preencha todos os campos. |
+| 2 | Nome: Enzo · Notas: 11, 8, 9 | Erro de nota fora de 0 a 10 | Use notas entre 0 e 10. |
+| 3 | Nome: Enzo · Notas: 5, 5, 5 | Média 5 → Recuperação | Enzo: média 5.0. Situação: Recuperação. |
+| 4 | Nome: Enzo · Notas: 7, 7, 7 | Média 7 → Aprovado | Enzo: média 7.0. Situação: Aprovado. |
+| 5 | Nome: Enzo · Notas: 3, 4, 2 | Média 3 → Reprovado | Enzo: média 3.0. Situação: Reprovado. |
+
 ## Autor
 
 Desenvolvido por [Enzo Noronha Costa Sousa](https://github.com/EnzoNoronhaCS).
